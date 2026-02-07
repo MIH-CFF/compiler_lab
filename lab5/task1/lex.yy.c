@@ -282,12 +282,14 @@ static void yy_fatal_error YY_PROTO(( yyconst char msg[] ));
 	*yy_cp = '\0'; \
 	yy_c_buf_p = yy_cp;
 
-#define YY_NUM_RULES 11
-#define YY_END_OF_BUFFER 12
-static yyconst short int yy_accept[17] =
+#define YY_NUM_RULES 21
+#define YY_END_OF_BUFFER 22
+static yyconst short int yy_accept[36] =
     {   0,
-        0,    0,   12,   10,    9,    8,    6,    7,    4,    2,
-        3,    5,    1,    9,    1,    0
+        0,    0,   22,   20,    1,   19,    6,   18,   18,   18,
+       18,   18,   18,   18,   16,   18,   17,   18,    1,    3,
+       11,    4,   14,    9,    7,    8,   15,   10,   16,    2,
+       17,    5,   12,   13,    0
     } ;
 
 static yyconst int yy_ec[256] =
@@ -295,17 +297,17 @@ static yyconst int yy_ec[256] =
         1,    1,    1,    1,    1,    1,    1,    1,    2,    3,
         1,    1,    1,    1,    1,    1,    1,    1,    1,    1,
         1,    1,    1,    1,    1,    1,    1,    1,    1,    1,
-        1,    2,    1,    1,    1,    1,    1,    1,    1,    4,
-        5,    6,    7,    1,    8,    1,    9,   10,   10,   10,
-       10,   10,   10,   10,   10,   10,   10,    1,    1,    1,
-        1,    1,    1,    1,    1,    1,    1,    1,    1,    1,
-        1,    1,    1,    1,    1,    1,    1,    1,    1,    1,
-        1,    1,    1,    1,    1,    1,    1,    1,    1,    1,
-        1,    1,    1,    1,    1,    1,    1,    1,    1,    1,
+        1,    2,    4,    1,    1,    1,    5,    6,    1,    7,
+        7,    8,    9,    1,   10,    1,   11,   12,   12,   12,
+       12,   12,   12,   12,   12,   12,   12,    1,    1,    7,
+       13,    7,    1,    1,   14,   14,   14,   14,   14,   14,
+       14,   14,   14,   14,   14,   14,   14,   14,   14,   14,
+       14,   14,   14,   14,   14,   14,   14,   14,   14,   14,
+        1,    1,    1,    7,    1,    1,   14,   14,   14,   14,
 
-        1,    1,    1,    1,    1,    1,    1,    1,    1,    1,
-        1,    1,    1,    1,    1,    1,    1,    1,    1,    1,
-        1,    1,    1,    1,    1,    1,    1,    1,    1,    1,
+       14,   14,   14,   14,   14,   14,   14,   14,   14,   14,
+       14,   14,   14,   14,   14,   14,   14,   14,   14,   14,
+       14,   14,    1,   15,    1,    1,    1,    1,    1,    1,
         1,    1,    1,    1,    1,    1,    1,    1,    1,    1,
         1,    1,    1,    1,    1,    1,    1,    1,    1,    1,
         1,    1,    1,    1,    1,    1,    1,    1,    1,    1,
@@ -322,35 +324,46 @@ static yyconst int yy_ec[256] =
         1,    1,    1,    1,    1
     } ;
 
-static yyconst int yy_meta[11] =
-    {   0,
-        1,    1,    1,    1,    1,    1,    1,    1,    1,    1
-    } ;
-
-static yyconst short int yy_base[17] =
-    {   0,
-        0,    0,   15,   16,   12,   16,   16,   16,   16,   16,
-       16,   16,    3,   10,    1,   16
-    } ;
-
-static yyconst short int yy_def[17] =
-    {   0,
-       16,    1,   16,   16,   16,   16,   16,   16,   16,   16,
-       16,   16,   16,   16,   16,    0
-    } ;
-
-static yyconst short int yy_nxt[27] =
-    {   0,
-        4,    5,    6,    7,    8,    9,   10,   11,   12,   13,
-       15,   14,   15,   14,   16,    3,   16,   16,   16,   16,
-       16,   16,   16,   16,   16,   16
-    } ;
-
-static yyconst short int yy_chk[27] =
+static yyconst int yy_meta[16] =
     {   0,
         1,    1,    1,    1,    1,    1,    1,    1,    1,    1,
-       15,   14,   13,    5,    3,   16,   16,   16,   16,   16,
-       16,   16,   16,   16,   16,   16
+        1,    1,    1,    1,    1
+    } ;
+
+static yyconst short int yy_base[36] =
+    {   0,
+        0,    0,   37,   38,   34,   38,   22,   21,   27,   38,
+        8,   19,   18,    6,   18,   16,    6,   13,   25,   38,
+       38,   38,   13,   38,   38,   38,   12,   38,   11,   38,
+       10,   38,   38,   38,   38
+    } ;
+
+static yyconst short int yy_def[36] =
+    {   0,
+       35,    1,   35,   35,   35,   35,   35,   35,   35,   35,
+       35,   35,   35,   35,   35,   35,   35,   35,   35,   35,
+       35,   35,   35,   35,   35,   35,   35,   35,   35,   35,
+       35,   35,   35,   35,    0
+    } ;
+
+static yyconst short int yy_nxt[54] =
+    {   0,
+        4,    5,    6,    7,    8,    9,   10,   11,   12,   13,
+       14,   15,   16,   17,   18,   23,   27,   31,   28,   31,
+       24,   31,   29,   31,   34,   33,   19,   32,   30,   29,
+       26,   25,   22,   21,   20,   19,   35,    3,   35,   35,
+       35,   35,   35,   35,   35,   35,   35,   35,   35,   35,
+       35,   35,   35
+    } ;
+
+static yyconst short int yy_chk[54] =
+    {   0,
+        1,    1,    1,    1,    1,    1,    1,    1,    1,    1,
+        1,    1,    1,    1,    1,   11,   14,   17,   14,   17,
+       11,   31,   29,   31,   27,   23,   19,   18,   16,   15,
+       13,   12,    9,    8,    7,    5,    3,   35,   35,   35,
+       35,   35,   35,   35,   35,   35,   35,   35,   35,   35,
+       35,   35,   35
     } ;
 
 static yy_state_type yy_last_accepting_state;
@@ -364,12 +377,13 @@ static char *yy_last_accepting_cpos;
 #define YY_MORE_ADJ 0
 #define YY_RESTORE_YY_MORE_OFFSET
 char *yytext;
-#line 1 "lexer.l"
+#line 1 "task1.l"
 #define INITIAL 0
-#line 2 "lexer.l"
-#include "parser.tab.h"
-#include <stdlib.h>
-#line 373 "lex.yy.c"
+#line 2 "task1.l"
+#include <stdio.h>
+#include <string.h>
+#include "task1.tab.h"
+#line 387 "lex.yy.c"
 
 /* Macros after this point can all be overridden by user definitions in
  * section 1.
@@ -520,10 +534,9 @@ YY_DECL
 	register char *yy_cp, *yy_bp;
 	register int yy_act;
 
-#line 6 "lexer.l"
+#line 10 "task1.l"
 
-
-#line 527 "lex.yy.c"
+#line 540 "lex.yy.c"
 
 	if ( yy_init )
 		{
@@ -574,13 +587,13 @@ yy_match:
 			while ( yy_chk[yy_base[yy_current_state] + yy_c] != yy_current_state )
 				{
 				yy_current_state = (int) yy_def[yy_current_state];
-				if ( yy_current_state >= 17 )
+				if ( yy_current_state >= 36 )
 					yy_c = yy_meta[(unsigned int) yy_c];
 				}
 			yy_current_state = yy_nxt[yy_base[yy_current_state] + (unsigned int) yy_c];
 			++yy_cp;
 			}
-		while ( yy_base[yy_current_state] != 16 );
+		while ( yy_base[yy_current_state] != 38 );
 
 yy_find_action:
 		yy_act = yy_accept[yy_current_state];
@@ -608,60 +621,118 @@ do_action:	/* This label is used only to access EOF actions. */
 
 case 1:
 YY_RULE_SETUP
-#line 8 "lexer.l"
-{ yylval = atoi(yytext); return NUMBER; }
+#line 11 "task1.l"
+{ }          /* ignore spaces */
 	YY_BREAK
 case 2:
 YY_RULE_SETUP
-#line 9 "lexer.l"
-{ return PLUS; }
+#line 13 "task1.l"
+{ return EQ; }
 	YY_BREAK
 case 3:
 YY_RULE_SETUP
-#line 10 "lexer.l"
-{ return MINUS; }
+#line 14 "task1.l"
+{ return NE; }
 	YY_BREAK
 case 4:
 YY_RULE_SETUP
-#line 11 "lexer.l"
-{ return MUL; }
+#line 15 "task1.l"
+{ return AND; }
 	YY_BREAK
 case 5:
 YY_RULE_SETUP
-#line 12 "lexer.l"
-{ return DIV; }
+#line 16 "task1.l"
+{ return OR; }
 	YY_BREAK
 case 6:
 YY_RULE_SETUP
-#line 13 "lexer.l"
-{ return LPAREN; }
+#line 17 "task1.l"
+{ return NOT; }
 	YY_BREAK
 case 7:
 YY_RULE_SETUP
-#line 14 "lexer.l"
-{ return RPAREN; }
+#line 19 "task1.l"
+{ return PEQ; }
 	YY_BREAK
 case 8:
 YY_RULE_SETUP
-#line 15 "lexer.l"
-{ return EOL; }
+#line 20 "task1.l"
+{ return MEQ; }
 	YY_BREAK
 case 9:
 YY_RULE_SETUP
-#line 16 "lexer.l"
-;   /* ignore whitespace */
+#line 21 "task1.l"
+{ return TEQ; }
 	YY_BREAK
 case 10:
 YY_RULE_SETUP
-#line 17 "lexer.l"
-{ printf("Invalid character: %s\n", yytext); }
+#line 22 "task1.l"
+{ return DEQ; }
 	YY_BREAK
 case 11:
 YY_RULE_SETUP
-#line 19 "lexer.l"
+#line 23 "task1.l"
+{ return MODEQ; }
+	YY_BREAK
+case 12:
+YY_RULE_SETUP
+#line 24 "task1.l"
+{ return EXPEQ; }
+	YY_BREAK
+case 13:
+YY_RULE_SETUP
+#line 25 "task1.l"
+{ return IDIVEQ; }
+	YY_BREAK
+case 14:
+YY_RULE_SETUP
+#line 27 "task1.l"
+{ return EXP; }
+	YY_BREAK
+case 15:
+YY_RULE_SETUP
+#line 28 "task1.l"
+{ return IDIV; }
+	YY_BREAK
+case 16:
+YY_RULE_SETUP
+#line 30 "task1.l"
+{
+                    strcpy(yylval.cvar, yytext);
+                    return NUM;
+                }
+	YY_BREAK
+case 17:
+YY_RULE_SETUP
+#line 35 "task1.l"
+{
+                    strcpy(yylval.cvar, yytext);
+                    return NAME;
+                }
+	YY_BREAK
+case 18:
+YY_RULE_SETUP
+#line 40 "task1.l"
+{ return yytext[0]; }
+	YY_BREAK
+case 19:
+YY_RULE_SETUP
+#line 42 "task1.l"
+{ return '\n'; }
+	YY_BREAK
+case 20:
+YY_RULE_SETUP
+#line 44 "task1.l"
+{
+                    printf("Invalid character: %s\n", yytext);
+                }
+	YY_BREAK
+case 21:
+YY_RULE_SETUP
+#line 47 "task1.l"
 ECHO;
 	YY_BREAK
-#line 665 "lex.yy.c"
+#line 736 "lex.yy.c"
 case YY_STATE_EOF(INITIAL):
 	yyterminate();
 
@@ -953,7 +1024,7 @@ static yy_state_type yy_get_previous_state()
 		while ( yy_chk[yy_base[yy_current_state] + yy_c] != yy_current_state )
 			{
 			yy_current_state = (int) yy_def[yy_current_state];
-			if ( yy_current_state >= 17 )
+			if ( yy_current_state >= 36 )
 				yy_c = yy_meta[(unsigned int) yy_c];
 			}
 		yy_current_state = yy_nxt[yy_base[yy_current_state] + (unsigned int) yy_c];
@@ -988,11 +1059,11 @@ yy_state_type yy_current_state;
 	while ( yy_chk[yy_base[yy_current_state] + yy_c] != yy_current_state )
 		{
 		yy_current_state = (int) yy_def[yy_current_state];
-		if ( yy_current_state >= 17 )
+		if ( yy_current_state >= 36 )
 			yy_c = yy_meta[(unsigned int) yy_c];
 		}
 	yy_current_state = yy_nxt[yy_base[yy_current_state] + (unsigned int) yy_c];
-	yy_is_jam = (yy_current_state == 16);
+	yy_is_jam = (yy_current_state == 35);
 
 	return yy_is_jam ? 0 : yy_current_state;
 	}
@@ -1547,7 +1618,7 @@ int main()
 	return 0;
 	}
 #endif
-#line 19 "lexer.l"
+#line 47 "task1.l"
 
 
 int yywrap() {

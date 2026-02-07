@@ -39,21 +39,36 @@
    /* Put the tokens into the symbol table, so that GDB and other debuggers
       know about them.  */
    enum yytokentype {
-     NUMBER = 258,
-     PLUS = 259,
-     MINUS = 260,
-     MUL = 261,
-     DIV = 262,
-     LPAREN = 263,
-     RPAREN = 264,
-     EOL = 265
+     DOUBLE = 258,
+     NAME = 259,
+     SQRT = 260,
+     LOG = 261,
+     EXP = 262,
+     SIN = 263,
+     COS = 264,
+     TAN = 265,
+     ABS = 266,
+     POW = 267,
+     UMINUS = 268
    };
 #endif
 
 
 
 #if ! defined YYSTYPE && ! defined YYSTYPE_IS_DECLARED
-typedef int YYSTYPE;
+typedef union YYSTYPE
+{
+
+/* Line 1676 of yacc.c  */
+#line 26 "task2.y"
+
+    char cvar[20];
+
+
+
+/* Line 1676 of yacc.c  */
+#line 71 "task2.tab.h"
+} YYSTYPE;
 # define YYSTYPE_IS_TRIVIAL 1
 # define yystype YYSTYPE /* obsolescent; will be withdrawn */
 # define YYSTYPE_IS_DECLARED 1
